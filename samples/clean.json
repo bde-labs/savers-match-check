@@ -1,0 +1,44 @@
+{
+  "tax_year": 2027,
+  "filing_status": "single",
+  "return_due_date_with_extensions": "2028-10-15",
+  "magi_parts": {
+    "agi": "30000.00",
+    "pretax_deferrals": "0.00",
+    "deductible_ira": "0.00",
+    "excluded_911_931_933": "0.00"
+  },
+  "people": [
+    {
+      "id": "p1",
+      "age_at_year_end": 30,
+      "full_time_student_months": 0,
+      "claimed_as_dependent": false,
+      "nonresident_alien": false,
+      "resident_election": false,
+      "contributions": [
+        {
+          "date": "2027-06-01",
+          "amount": "1500.00",
+          "kind": "ira"
+        }
+      ],
+      "distributions": [],
+      "destination": {
+        "type": "ira",
+        "accepts_match": true
+      },
+      "elect_refundable_credit": false
+    }
+  ],
+  "spouse_joint_years": null,
+  "stated": {
+    "p1": {
+      "eligible": true,
+      "qualified_contributions": "1500.00",
+      "pct": "19",
+      "match": "285.00",
+      "refundable_credit": "0.00"
+    }
+  }
+}

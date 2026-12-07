@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "savers-match-check"
+version = "0.1.0"
+description = "Check Saver's Match arithmetic for synthetic households: eligibility, MAGI percentage, contributions and the match amount."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["tax", "savers-match", "retirement", "irs", "irc-6433", "validator", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+savers-match-check = "savers_match_check.__main__:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/savers-match-check"
+Repository = "https://github.com/bde-labs/savers-match-check"
+Issues = "https://github.com/bde-labs/savers-match-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["savers_match_check*"]
